@@ -94,7 +94,7 @@ Open http://localhost:8501 and upload an image from `samples/`.
 Python · OpenCV · NumPy · Pillow · Tesseract · RapidFuzz · pandas · Streamlit
 
 ## Author
-Deena Jabatchu · [GitHub](https://github.com/deenajabatchu)
+Deenaja Batchu · [GitHub](https://github.com/deenajabatchu)
 
 ## License
 MIT
